@@ -1,0 +1,108 @@
+================================================================
+WAWA TAILOR REQUEST - 7-DAY BUILD ROADMAP
+================================================================
+Stack: Simple Frontend Framework + Java Backend + MySQL Database
+Hosting: GitHub Pages (Frontend) + Free Cloud Tier (Backend & DB)
+================================================================
+
+DAY 1 - DOMAIN MODELING & HOSTING SETUP
+----------------------------------------------------------------
+SOLID SINGLE GOAL:
+Finalize the complete database schema (ERD), list all tailoring
+business rules/edge cases with your mom, and verify your free-tier
+hosting choices (Java backend + MySQL-compatible database).
+
+Key Checklist:
+- Talk with your mom about garment types, lead times, daily slot
+  limits, and required customer/measurement details.
+- Design normalized tables (customers, requests, garment services,
+  measurements/status).
+- Set up the GitHub repository structure (without any passwords
+  or secret keys).
+
+
+DAY 2 - LOCAL MYSQL & DATA ACCESS LAYER
+----------------------------------------------------------------
+SOLID SINGLE GOAL:
+Have your MySQL database running locally with sample data and
+successfully connect your Java app to read and write records using
+parameterized queries.
+
+Key Checklist:
+- Install MySQL locally and create your tables with constraints.
+- Insert realistic sample tailoring requests.
+- Build your Java DAO/Repository layer with safe, parameterized SQL
+  (no string concatenation).
+
+
+DAY 3 - JAVA BACKEND CORE & REST API
+----------------------------------------------------------------
+SOLID SINGLE GOAL:
+Build a working Java backend API that handles creating, viewing,
+and updating tailoring requests while enforcing core business rules.
+
+Key Checklist:
+- Separate code cleanly using OOP (models, service/business logic,
+  controllers/endpoints).
+- Implement slot availability checks and required input validation.
+- Return clear HTTP status codes and error messages.
+
+
+DAY 4 - EDGE CASES, ERROR HANDLING & API TESTING
+----------------------------------------------------------------
+SOLID SINGLE GOAL:
+Verify that every single API endpoint handles invalid inputs and
+edge cases safely, with CORS enabled for your future frontend.
+
+Key Checklist:
+- Test double-request attempts, past dates, missing fields, invalid
+  contact info, and status transitions (Pending -> Confirmed ->
+  Fitting -> Completed / Cancelled).
+- Enable CORS so your frontend can communicate with the backend.
+- Confirm every endpoint works reliably via an API testing tool.
+
+
+DAY 5 - CUSTOMER BOOKING FRONTEND
+----------------------------------------------------------------
+SOLID SINGLE GOAL:
+Build a clean, mobile-friendly customer request interface where
+anyone can select a service, pick a valid slot, and submit their
+details.
+
+Key Checklist:
+- Use a simple frontend framework for the request form.
+- Add clear validation hints, confirmation states, and friendly
+  error messages.
+- Test the layout on a mobile screen size.
+
+
+DAY 6 - TAILOR MANAGEMENT VIEW & INTEGRATION
+----------------------------------------------------------------
+SOLID SINGLE GOAL:
+Connect your frontend to your live Java backend and build a simple
+management view where your mom can view, filter, and update requests.
+
+Key Checklist:
+- Build your mom's view to inspect upcoming requests by date/status.
+- Allow status updates, rescheduling, and cancellations.
+- Run a complete end-to-end test from request submission to view.
+
+
+DAY 7 - CLOUD DEPLOYMENT & PORTFOLIO POLISH
+----------------------------------------------------------------
+SOLID SINGLE GOAL:
+Deploy the full-stack app live at zero cost (GitHub Pages + cloud
+backend/database) and publish a clear README for your CS portfolio.
+
+Key Checklist:
+- Configure database credentials using environment variables on your
+  host (never commit secrets to GitHub).
+- Deploy the Java backend and database, then publish the frontend
+  on GitHub Pages.
+- Do a final live smoke test with your mom.
+- Add your .sql schema/seed file and document architecture, edge
+  cases, and tradeoffs in README.md.
+
+================================================================
+DAILY RULE: Do not end the day until the SOLID SINGLE GOAL is done.
+================================================================

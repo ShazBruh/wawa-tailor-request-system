@@ -1,0 +1,116 @@
+================================================================
+WAWA TAILOR REQUESTS - MOM INTERVIEW CHECKLIST (DAY 1)
+Goal: Gather all business rules, data fields, and edge cases
+so you can finalize the ERD (database schema) today.
+================================================================
+
+Format:
+"-" for questions
+"=" for answers obtained from client (mom)
+"*" for the summary and implementation plan
+
+1. GARMENT TYPES & SERVICES
+----------------------------------------------------------------
+- What types of garments or services do you accept? (e.g., Baju Kurung, Baju Melayu, Kebaya, Dress, Alterations, Hemming, Zipper replacement, etc.)
+= Requests that are doable and simple. This is tailoring field is very vast, mastering all requires time.
+= Example doable requests are alteration on clothes, Modern Kurung, Traditional Kurung, Jubah, Blouse, etc.
+* This need reconfirmation of lists of acceptable requests. This is to make it easier for customers to choose which type of clothes they want to be made.
+
+- What is the standard base price (or price range) for each?
+= Depends on the difficulty. The price is decided based on the customer's request before they come to the set appointment or deliver example clothes.
+* The price depends on the clothes, urgency and custom requests.
+
+- What is the minimum lead time (in days) for each service? (e.g., Alteration = 2 days, Custom Baju Kurung = 14 days)
+= Depends on the difficulty of the request. For example, alteration can be done withing a day, but sewing a Baju Kurung from a roll of cloth will take time.
+* Lead time will be recorded after the appointment. The priority of each requests depends entirely on the tailor herself. If the customer asks for alteration (simple) but wants it before the next week, although the alteration can be done within a day, then the alteration request will be moved to low priority.
+
+- Are there any services you do NOT accept or only accept seasonally (e.g., Hari Raya rush)?
+= Requests are declined only when there are too much were accepted, or when the customer has an unrealistic requests. There specifically has no season, but as usual, it depends entirely on the tailor.
+* The tailor should be able to see the lists of requests already in the database (accepted). From the, she can determine if she can handle more requests, or should decline any. If there are too much to handle, then the tailor could close requests and open back when the time comes.
+
+
+2. SCHEDULE, SLOTS & DAILY LIMITS
+----------------------------------------------------------------
+- What days of the week and hours are you open for requests or fittings?
+= Anytime, depends on customer's and the tailor's free time. Can not overlap.
+* Requests and appointment date should be recorded. After customer send their requests, the tailor can see their informations, including appointment date. From there, the tailor can manage how many appointments are there, contact the customer for details (like lack of info or change appointment date) or decline requests.
+
+- How long does a typical appointment/fitting take? (e.g., 30 mins, 1 hour)
+= Appointments are optional, but new customer is highly recommended to attend an appointment. The duration of the appointment depends on the requests.
+* Duration of appointment doesn't matter much. For customer who have never send a requests, appointment should be compulsary. Customer who sent requests before can just either send an example clothing as reference, or the tailor can get their measurements from their previous requests.
+
+- How many requests or fittings can you realistically handle per day or per time slot?
+= Maximum 2 to 3 appointments a day. As said before, depends on customer's and the tailor's free time.
+* Appointment can't be made if the chosen day has already 3 appointments.
+
+- Do you want customers to pick a specific time slot (e.g., 10:00 AM, 2:00 PM) or just a date?
+= Customer should pick specific appointment time slot
+* There should be a fixed time slot instead. (e.g 10 AM to 12 AM, 2 PM to 4 PM)
+
+- How far in advance should customers be allowed to book? (e.g., at least 2 days from today, up to 2 months ahead)
+= at least 1 day before. Earlier is better, more time to work on the order.
+* Customer can NOT book an appointment for today.
+
+
+3. CUSTOMER INFORMATION & MEASUREMENTS
+----------------------------------------------------------------
+- What customer contact details are MANDATORY? (e.g., Full Name, Phone/WhatsApp number)
+= name, address, tel no., due date, request type, provided cloth meter, price.
+* Request date is the date when the request is sent. Price depends on the request type. The more closer is the due date to the current date, the higher the price will be. Provided cloth meter also depends on request type.
+
+- What customer details are OPTIONAL? (e.g., Email, Instagram handle, Address, Special notes)
+= sketch, cloth sample, extra notes, deposit, example cloth
+* These are all optional and can be added by the tailor herself.
+
+- Which body measurements do you usually record? (e.g., Shoulder, Chest/Bust, Waist, Hip, Sleeve length, Garment length, Neck, Inseam, etc.)
+= shoulder, arm, chest, waist, back, garment length, skirt/fabric length, wrist, armpit, fabric width
+* Customers can add these when requesting, but preferably, during the appointment, especially for first-time customers.
+
+- Which unit do you use for measurements? (inches or cm?)
+= For body measurements, in each. For cloth measurement, meter.
+
+- Do customers provide measurements online, or do you always measure them in person during the appointment? Should returning customers be able to reuse saved measurements from a previous request?
+= For full-body measurements, they shoud attend. For certain part, they can provide themselves.
+= Regular customers don't need to provide, as their measurement data has already been record
+* As said before, customers can add these when requesting, but preferably, during the appointment, especially for first-time customers.
+
+4. BOOKING STATUSES & WORKFLOW
+----------------------------------------------------------------
+- What are the exact stages of a request from start to finish?
+(Suggested flow: Pending -> Confirmed -> Fitting -> Completed / Cancelled — does anything need to be added or removed?)
+= Customer request -> customer attend appointment -> taior start sewing -> sewing complete -> check for anything wrong -> make resit -> tell customer -> payment -> request complete
+* In the system, it can be simplified to pending -> confirmed -> sewing -> finalizing -> waiting for approval -> waiting for payment -> completed. Customer or the tailor can cancel the request anytime.
+
+- Who confirms a request? (Automatic confirmation, or do you manually approve it first?)
+= the tailor
+* THE tailor
+
+- When you view your requests list, what information do you want to see immediately at a glance?
+(e.g., Customer name, phone, garment type, date/time, status)
+= Measurement
+* Just show the full information, but highlight on the measurements.
+
+5. PRICING, DEPOSITS & EDGE CASES
+----------------------------------------------------------------
+- Do you require a deposit before starting work? If yes, how much (fixed amount or percentage)?
+= depends, but usually no need. Kalau ada deposit, ambik
+= Usually don't need. But if the customer offers (usually in the appointment), then the tailor will accept it.
+* Deposit is optional.
+
+- How do you handle rush / urgent requests? (Extra fee? Not allowed online?)
+= Urgent requests requires extra fees. Super urgent requests (requests that must be done within a short amount of time) are declined. Change of deadline date will result to the priority of the request to change.
+* As said before, the shorter the request date with the dateline, the higher the fee.
+
+- Can customers bring their own fabric, or do you also supply fabric? Should we record fabric notes?
+= Customer should bring their own fabric during appointment.
+* During the request, the required cloth length has been provided, so their cloth should be the required cloth length, and be brought to the tailor during the appointment.
+
+- What is your rule for cancellations and rescheduling? (e.g., must inform at least 24 hours before)
+= no rule, depends on customer. Cloth will be returned to the customer after request cancellation.
+
+- What happens if a customer doesn't show up (no-show)?
+= reorganize with the customer. Either postpone or cancel
+* In the system, changing the appointment date is not necessary. But if the customer really did not came, then the request will be cancelled.
+
+- Can one customer request multiple garments in the same appointment, or one request per garment?
+= one request can have many garments, minimum of one.
